@@ -5,7 +5,7 @@ void print(int i, int n) {
         return;
     }
 
-    printf("Abinav");
+    printf("Koushik");
     print(i + 1, n);
 }
 
