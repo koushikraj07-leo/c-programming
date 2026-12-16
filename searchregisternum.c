@@ -11,7 +11,7 @@ int main() {
     for (i = 0; i < count; i++) {
         scanf("%d", &regNum[i]);
     }
-
+    printf("successfully roll numbers are added\n");
     printf("Enter roll number to search: ");
     scanf("%d", &searchRoll);
 
